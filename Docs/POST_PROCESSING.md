@@ -3,7 +3,7 @@ A contributor changing a key reads this first; the consumer side is the Unity pr
 
 ## Structure
 
-From `Models/CLAUDE.md` ("PostProcessing"), which keeps the summary.
+From `Models/AGENTS.md` ("PostProcessing"), which keeps the summary.
 
 - `GameLevel.PostProcessingEvents` is at generation 1 like every other domain (it had moved while the
   ColorCurves migrator existed; see `docs/issues/COLOR_CURVES_HISTORY.md` in the consuming project).

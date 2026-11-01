@@ -1,6 +1,6 @@
 # Audio tracks: `AudioLevel`, `LevelTrack`, `LevelTrackEffects`
 
-Split out of `Models/CLAUDE.md`, which keeps the summary and links here. Design facts of
+Split out of `Models/AGENTS.md`, which keeps the summary and links here. Design facts of
 `Models/Audio/` and `Models/AudioEffects/` that the code cannot say by itself; the consumer side is
 the Unity project's `BuildAudioJob`.
 

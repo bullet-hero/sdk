@@ -14,7 +14,7 @@ namespace BH.SDK.Models.Hints
 {
     // The only aggregate carrying nothing authored: everything is DERIVED, safe to throw away, and a
     // missing, wrong or stale field changes nothing visible. Kept apart from the aggregates it
-    // describes so "authored" vs "measured" is structural. Models/Hints/CLAUDE.md
+    // describes so "authored" vs "measured" is structural. Models/Hints/AGENTS.md
 
     /// <summary>
     /// Everything measured ABOUT the level rather than authored in it: preallocation sizes, warm-up

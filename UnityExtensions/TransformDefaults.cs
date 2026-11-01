@@ -4,7 +4,7 @@ namespace BH.SDK
 {
     // The zero state of a TRANSFORM, and only that. Size stays (1, 1) here while defaults.size is zero (an
     // object with no size keyframes): two questions, not one. Not clamps, so not Rules/
-    // (UnityExtensions/CLAUDE.md).
+    // (UnityExtensions/AGENTS.md).
 
     /// <summary> The zero state of a 2D transform - what an unauthored one reads as. </summary>
     public static class TransformDefaults

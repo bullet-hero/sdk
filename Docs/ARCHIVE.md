@@ -1,7 +1,7 @@
 # Archives, stores, crypto, collections and profiles
 
 Contributor-facing reasoning for `Services/Content`, `Archive`, `Crypto`, `LevelArchive`, `Collections`
-and `Profile`. `Services/CLAUDE.md` carries the map; the code keeps one-line pointers here. This SDK
+and `Profile`. `Services/AGENTS.md` carries the map; the code keeps one-line pointers here. This SDK
 reads files (it was where the SDK started to), so any header claiming it reads none is stale.
 
 ## The store
@@ -353,7 +353,7 @@ it) routes them through its own mechanism, while a caller owning the model uses 
   cannot be dropped in favour of an earlier-sorting language-specific one; the cap counts code units
   (it bounds the file) and a character is taken whole or not at all.
 
-## The folder at a glance (moved from `Services/CLAUDE.md`)
+## The folder at a glance (moved from `Services/AGENTS.md`)
 
 The folder file keeps the traps; this is its map, with what the sections above do not already say.
 

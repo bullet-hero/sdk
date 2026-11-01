@@ -1,6 +1,6 @@
 # Generators: the reasoning behind the contract and the shipped set
 
-Contributor-facing. `Generators/README.md` is how to write one and the roster; `Generators/CLAUDE.md` is
+Contributor-facing. `Generators/README.md` is how to write one and the roster; `Generators/AGENTS.md` is
 the map. This file holds the design reasoning the code used to carry in comments, per piece.
 
 ## The contract
@@ -86,7 +86,7 @@ the map. This file holds the design reasoning the code used to carry in comments
 - **`GeneratorContext`**: a generator mutates THROUGH it and nowhere else. `Scope` and `Counter` are a
   pair and neither is inferred from the other: a Prefab implements both `IObjectScope` and
   `IObjectIdCounter` on one class, but at level scope `Level.Game` is the scope and `Level.Settings` the
-  counter (the SDK `CLAUDE.md`, "the split every consumer must get right"). `Create` deliberately does NOT
+  counter (the SDK `AGENTS.md`, "the split every consumer must get right"). `Create` deliberately does NOT
   set Span/Layer/ParentObjectId - only the generator knows whether it means "spread across the range" or
   "all on one frame" - and cannot use `LevelUtils.SetObjectId` (it takes `LevelSettings`, the wrong counter
   in a template).
@@ -229,7 +229,7 @@ the map. This file holds the design reasoning the code used to carry in comments
   existed before the run. It reports its estimate as Resources (entries written and dropped), honest and
   non-zero whenever there is anything to do.
 
-## The folder at a glance (moved from `Generators/CLAUDE.md`)
+## The folder at a glance (moved from `Generators/AGENTS.md`)
 
 The folder file keeps the traps; this is its former text, whole.
 

@@ -1,6 +1,6 @@
 # Serialization: the reasoning behind the codecs and converters
 
-Contributor-facing. `Serialization/CLAUDE.md` carries the folder map and the traps, compressed, and
+Contributor-facing. `Serialization/AGENTS.md` carries the folder map and the traps, compressed, and
 links here; `Docs/VERSIONING.md` carries the envelope and the migration rules. This file holds the
 measured `.blob` / JSON costs, the entry points, the retired enum numbers, the design reasoning the code
 used to carry in comments, and the verified negatives.

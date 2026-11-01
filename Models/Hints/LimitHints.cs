@@ -21,7 +21,7 @@ namespace BH.SDK.Models.Hints
         public int Instances { get; set; }
 
         // Shapes are counted in two buckets (two pools); Auto counts as transparent unless a resolver
-        // says otherwise. Why: Models/Hints/CLAUDE.md
+        // says otherwise. Why: Models/Hints/AGENTS.md
 
         /// <summary> Peak simultaneous shape objects on the opaque path - a subset of Instances. </summary>
         [RuleInRange(LevelRules.MinCapacityHint, LevelRules.MaxCapacityHint)]

@@ -25,7 +25,7 @@ is never omitted whole, `Docs/NAMING.md`); a non-null list is exactly `ThemeCoun
 null entry means that one slot is unnamed. The shipped Balanced preset names its slots by hue and
 ignores the bands, so nothing derives a name from a band.
 
-From `Models/CLAUDE.md` ("Theme"), which keeps the summary:
+From `Models/AGENTS.md` ("Theme"), which keeps the summary:
 
 - `ThemeData` (`Level.Resources.Themes`) holds a fixed `Color4Value[64] Matrix` (the 8x8 grid above)
   and, beside it, the NULLABLE `List<string> ColorNames` (`clrn`) of the same length. **Null is the
@@ -68,7 +68,7 @@ collection for no reason a reader of the file could guess.
 
 ## EffectData (Models/Effects)
 
-The shape, from `Models/CLAUDE.md` ("Effects"), which keeps the summary: `EffectObject.EffectId` points
+The shape, from `Models/AGENTS.md` ("Effects"), which keeps the summary: `EffectObject.EffectId` points
 at an `EffectData` resource (`Models/Data/EffectData.cs`, `Level.Resources.Effects`) - the SDK-side
 analog of Unity's `EffectGameStatic` index table. `EffectData` groups: `Core`
 (render/loop/particle-count/lifetime/texture/pivot), `Forces` (gravity/velocity/orbital/linear-force),

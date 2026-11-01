@@ -1,6 +1,6 @@
 # Level hints: the advisory aggregate (`Models/Hints/`)
 
-Split out of `Models/Hints/CLAUDE.md`, which keeps the summary and links here.
+Split out of `Models/Hints/AGENTS.md`, which keeps the summary and links here.
 
 `LevelHints` (`Level.Hints`, `[ModelGeneration(LevelHints, ModelGenerations.V1_AlphaRelease)]`) is the fifth aggregate on `Level`
 and the only one carrying **nothing an author wrote**. Everything in it is DERIVED from the other

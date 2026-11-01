@@ -2,7 +2,7 @@ namespace BH.SDK.Serialization.Serializers
 {
     // Which IDataSerializer wire format a byte[] envelope was written with; byte-backed to persist
     // beside the bytes. Members 1 (Bson) and 2 (JsonPretty) are RETIRED and never reissued: a number
-    // is what a settings file holds, and RuleEnumValid repairs an old one to Json (Serialization/CLAUDE.md).
+    // is what a settings file holds, and RuleEnumValid repairs an old one to Json (Serialization/AGENTS.md).
 
     /// <summary> Which wire format a document was written with. </summary>
     public enum SerializationType : byte

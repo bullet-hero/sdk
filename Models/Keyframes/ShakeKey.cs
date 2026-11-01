@@ -37,7 +37,7 @@ namespace BH.SDK.Models.Keyframes
         public float IntensityY { get; set; }
 
         // A fresh shake does nothing and snaps (zero intensity, Constant ease): easing into a procedural
-        // offset would ramp the screen before a key meant to hit ON a beat. Models/Keyframes/CLAUDE.md
+        // offset would ramp the screen before a key meant to hit ON a beat. Models/Keyframes/AGENTS.md
 
         /// <summary> How a shake is blended into when nothing says otherwise - see the note above. </summary>
         public const EaseType DefaultShakeEase = EaseType.Constant;

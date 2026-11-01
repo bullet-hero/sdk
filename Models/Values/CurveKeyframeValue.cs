@@ -58,7 +58,7 @@ namespace BH.SDK.Models.Values
         public float OutWeight { get; set; }
 
         // A separate bit, not a CurveTangentMode member (brokenness is independent in Unity): authored
-        // intent, whether the two tangents were MEANT to differ. Models/Values/CLAUDE.md
+        // intent, whether the two tangents were MEANT to differ. Models/Values/AGENTS.md
 
         /// <summary> Whether the two tangents are meant to differ - a corner rather than a smooth
         /// pass-through. False mirrors one side onto the other as it is dragged. </summary>

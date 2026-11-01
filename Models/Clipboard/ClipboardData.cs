@@ -16,7 +16,7 @@ namespace BH.SDK.Models.Clipboard
 {
     // A partial level, not a container of its own kind: every section reuses a collection type the
     // format owns, so no new converter. Objects vs KeyObjects and the missing anchor frame: see
-    // Clipboard/CLAUDE.md.
+    // Clipboard/AGENTS.md.
 
     /// <summary>
     /// One copied selection, split into one section per editor timeline. A consumer keeps a single

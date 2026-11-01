@@ -12,7 +12,7 @@ using Newtonsoft.Json;
 namespace BH.SDK.Models.Keyframes
 {
     // Only ever SHRINKS: MaxValue is the authored size, the renderer steps down until the text fits the rect.
-    // min > max is legal and the renderer resolves it. Models/Keyframes/CLAUDE.md
+    // min > max is legal and the renderer resolves it. Models/Keyframes/AGENTS.md
 
     /// <summary>
     /// Auto-sizing font key: a band the text is fitted into rather than a size it is drawn at. Both

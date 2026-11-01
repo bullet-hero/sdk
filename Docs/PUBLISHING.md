@@ -1,6 +1,6 @@
 # Publishing: why the readiness check is shaped the way it is
 
-Contributor-facing reasoning for `Publishing/`; the folder's `CLAUDE.md` carries the map. Code
+Contributor-facing reasoning for `Publishing/`; the folder's `AGENTS.md` carries the map. Code
 comments there keep one line and point here.
 
 ## What the pass is

@@ -1,5 +1,5 @@
 Design facts of the statistics models in `Models/Statistics/` that the code cannot say by itself.
-`Models/Statistics/CLAUDE.md` is the structural map (which document holds what); this file is why each
+`Models/Statistics/AGENTS.md` is the structural map (which document holds what); this file is why each
 group is shaped as it is. What a player sees is in `DocsPublic/`.
 
 ## Two documents, one per subject

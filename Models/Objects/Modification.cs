@@ -23,7 +23,7 @@ namespace BH.SDK.Models.Objects
     // No deep inheritance of changes
 
     // One of the three models the generator does not cover (Value is untyped), yet `partial` for
-    // ValidationGenerator: BHS1101 is an error otherwise. Models/Objects/CLAUDE.md
+    // ValidationGenerator: BHS1101 is an error otherwise. Models/Objects/AGENTS.md
 
     /// <summary>
     /// One per-placement field override: "in this PrefabObject, that object's that field is this value
@@ -153,7 +153,7 @@ namespace BH.SDK.Models.Objects
         #region Blob
 
         // The one member with no type, so the one the generator refuses. Value is written as JSON TEXT:
-        // that is what makes .json and .blob agree. Models/Objects/CLAUDE.md
+        // that is what makes .json and .blob agree. Models/Objects/AGENTS.md
 
         private static readonly Serialization.SerializationService JsonForValue = new();
 

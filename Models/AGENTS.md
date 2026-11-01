@@ -1,10 +1,9 @@
-# CLAUDE.md - Assets/Plugins/BH.SDK/Models
+# AGENTS.md - Assets/Plugins/BH.SDK/Models
 
-Read `Assets/Plugins/BH.SDK/CLAUDE.md` first - it carries the mental model, the folder index and the
+Read `AGENTS.md` first - it carries the mental model, the folder index and the
 layer-wide conventions. This file is folder-local.
 
-**Documentation for this layer is per-subfolder.** Each file below loads only when you touch
-a file in that folder.
+**Documentation for this layer is per-subfolder.** Read the relevant file below before editing a file in that folder.
 
 ## Folder index
 
@@ -13,21 +12,21 @@ name, short on purpose (`Docs/SERIALIZATION.md`, "Keys").
 
 | Folder | What it owns | File |
 |---|---|---|
-| `Clipboard/` | the clipboard aggregate | `Clipboard/CLAUDE.md` |
-| `Game/` | `GameLevel` + level-global event tracks | `Game/CLAUDE.md` |
-| `Hints/` | `LevelHints` + `LimitHints` - everything advisory | `Hints/CLAUDE.md` |
-| `Keyframes/` | keyframe wrapper types | `Keyframes/CLAUDE.md` |
-| `Objects/` | the scene-object hierarchy | `Objects/CLAUDE.md` |
-| `Resources/` | level resource dictionaries + `TypedResourceId` family | `Resources/CLAUDE.md` |
-| `SettingGroups/` | two unrelated aggregates share it: `LevelSettings` (per-level) vs. `UserSettings`' sub-groups (per-device) | `SettingGroups/CLAUDE.md` |
-| `Statistics/` | the two statistics roots | `Statistics/CLAUDE.md` |
-| `Values/` | polymorphic Value implementations | `Values/CLAUDE.md` |
+| `Clipboard/` | the clipboard aggregate | `Clipboard/AGENTS.md` |
+| `Game/` | `GameLevel` + level-global event tracks | `Game/AGENTS.md` |
+| `Hints/` | `LevelHints` + `LimitHints` - everything advisory | `Hints/AGENTS.md` |
+| `Keyframes/` | keyframe wrapper types | `Keyframes/AGENTS.md` |
+| `Objects/` | the scene-object hierarchy | `Objects/AGENTS.md` |
+| `Resources/` | level resource dictionaries + `TypedResourceId` family | `Resources/AGENTS.md` |
+| `SettingGroups/` | two unrelated aggregates share it: `LevelSettings` (per-level) vs. `UserSettings`' sub-groups (per-device) | `SettingGroups/AGENTS.md` |
+| `Statistics/` | the two statistics roots | `Statistics/AGENTS.md` |
+| `Values/` | polymorphic Value implementations | `Values/AGENTS.md` |
 | `Effects/`, `Audio/`, `AudioEffects/`, `PostProcessing/` | per-domain payload data | below |
 | `Events/` | one-shot markers/checkpoints, not animated tracks | - |
 | `Data/` | `ThemeData`/`EffectData`/`CompositeShape` - resource-level aggregate payloads | `Docs/RESOURCE_DATA.md` |
 | `Meta/` | `Author` (a localizable free-text credit line, not a role enum) and `ResourceMeta` | `Docs/RESOURCE_META.md` |
 | `Interfaces/`, `Enums/` | contracts; enums whose numbers a file stores | `Docs/ENUMS.md` |
-| `Primitives/` | id structs - **read `Assets/Plugins/BH.SDK/Docs/IDENTIFIERS.md` before adding an id** (`Guid` vs `int`, and whether they will ever be unified) | - |
+| `Primitives/` | id structs - **read `Docs/IDENTIFIERS.md` before adding an id** (`Guid` vs `int`, and whether they will ever be unified) | - |
 
 ## The `IModel<T>` contract
 

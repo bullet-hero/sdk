@@ -10,7 +10,7 @@ namespace BH.SDK.Rules
     {
         // THE TIMELINE COUNTS FROM ONE, a format decision: frame f covers [(f-1)/fps, f/fps). FRAME, COUNT
         // and DELTA are three kinds of number and only the first shifts (FrameUtils has a pair for each).
-        // Full convention: "Frames, spans and the timeline" in the root CLAUDE.md.
+        // Full convention: "Frames, spans and the timeline" in the root AGENTS.md.
 
         /// <summary> Lowest frame allowed, read by AudioFileLevelGenerator, AudioTextureGeneratorsTests, BaseLevelGenerator and 40 more. </summary>
         public const int MinFrame = 1;

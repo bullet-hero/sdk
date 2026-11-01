@@ -2,7 +2,7 @@
 
 namespace BH.SDK.Serialization
 {
-    // There is no formatting setting: every JSON document written is compact (Serialization/CLAUDE.md).
+    // There is no formatting setting: every JSON document written is compact (Serialization/AGENTS.md).
 
     /// <summary> What a <see cref="SerializationService"/> is built with. </summary>
     [System.Serializable]

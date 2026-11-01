@@ -1,6 +1,6 @@
-# CLAUDE.md - `Assets/Plugins/BH.SDK/Services/AudioAnalysis`
+# AGENTS.md - `Services/AudioAnalysis`
 
-Read `Assets/Plugins/BH.SDK/CLAUDE.md` first - it carries the mental model, the folder index and the
+Read `AGENTS.md` first - it carries the mental model, the folder index and the
 layer-wide conventions. This file is folder-local.
 
 `AudioAnalyzer.Analyze` hears a mono signal (envelopes, per-band onsets, tempo, downbeat, sections,

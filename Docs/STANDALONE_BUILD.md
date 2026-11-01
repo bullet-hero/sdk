@@ -1,6 +1,6 @@
 # Building the SDK without Unity
 
-Split out of the SDK's root `CLAUDE.md`, which keeps the summary and links here.
+Split out of the SDK's root `AGENTS.md`, which keeps the summary and links here.
 
 The main `BH.SDK` asmdef is deliberately Unity-independent: `noEngineReferences: true`, depends only
 on Newtonsoft.Json/Newtonsoft.Json.Bson (NuGet). Everything that touches `UnityEngine` lives in

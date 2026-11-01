@@ -90,7 +90,7 @@ namespace BH.SDK.Models.Meta
 
         // Which record a card names, decided by the author: a level's presentation may never open level.json.
         // Declared LAST: the blob writes in declaration order and that order is append-only
-        // (.claude/rules/sdk-format.md). Anything new goes here, under this comment.
+        // (Docs/AgentRules/sdk-format.md). Anything new goes here, under this comment.
 
         /// <summary> Whether this resource is worth naming on the level's card, not only inside the
         /// full credits. False is ordinary - most records are paperwork, not a headline. </summary>

@@ -124,7 +124,7 @@ comments used to carry. What a player or an author needs to know is in `DocsPubl
 ### Frames
 
 - **The timeline counts from one**; the three kinds of number and `NoFrame` are in the root
-  `CLAUDE.md` ("Frames, spans and the timeline"). `NoFrame` is below `MinFrame`, so it never collides
+  `AGENTS.md` ("Frames, spans and the timeline"). `NoFrame` is below `MinFrame`, so it never collides
   with a real frame and is what a default-initialised int holds. It is not an index sentinel.
 - `FrameRules.MaxFrameDuration` is chosen from what a level can plausibly be, not `int.MaxValue`:
   about 4.6 hours at 60 fps, about 17 minutes at the 1000 fps ceiling. Without it a hostile file
@@ -231,7 +231,7 @@ comments used to carry. What a player or an author needs to know is in `DocsPubl
   the pool (worst-frame COST). The particle maximum is the VFX graph `capacity` in BOTH
   `UniversalVFX_Local/World` assets: the graph clamps silently above it. It was 32 768 and the pairing
   was the cost, since per-frame passes dispatch over capacity, not live count; the heaviest corpus
-  effect asks 500, medians are tens; both moved to 1024 (measurement in `GamePlayer`'s CLAUDE.md).
+  effect asks 500, medians are tens; both moved to 1024 (measurement in `GamePlayer`'s AGENTS.md).
   `ParticleCount` is a spawn RATE, `capacity` a population; they are equal by decision, not
   arithmetic. Lowering a bound never corrupts a level (`RuleInRange` clamps). Lifetime is bounded
   because emitter cost is about rate x lifetime and a one-shot burst scales with it. The ellipse
@@ -281,7 +281,7 @@ comments used to carry. What a player or an author needs to know is in `DocsPubl
 - A player size modifier is a MULTIPLIER of the size the player already is (neutral 1, see
   `PlayerEvents.Sizes`), with no maximum: a player scaled to nothing is still there and hittable.
 - **`ValueRules`' layer constants define reserved draw-order bands, not just a clamp** (moved here from
-  the SDK's root `CLAUDE.md`). Authored content is capped to `[MinLayer, MaxLayer]` = `[-1000, 1000]`;
+  the SDK's root `AGENTS.md`). Authored content is capped to `[MinLayer, MaxLayer]` = `[-1000, 1000]`;
   everything above that is reserved for the Unity project's editor-only overlays
   (`MinLayerSelection` = `MaxLayer + MinLayerDelta` for selection outlines, `MinLayerGrid` = 1250 for
   the viewport grid, `MinLayerColliders` = 1400 for the collider fills, `MinLayerGizmos` = 1500 for

@@ -12,7 +12,7 @@ using Newtonsoft.Json;
 namespace BH.SDK.Models.Game
 {
     // The two force tracks are carried by the format and applied by nobody yet. Why, and why the domain
-    // stays at 1.0: Models/Game/CLAUDE.md
+    // stays at 1.0: Models/Game/AGENTS.md
 
     /// <summary>
     /// Level-driven overrides of the player's own state: three independent switch tracks (e.g. visible
@@ -59,7 +59,7 @@ namespace BH.SDK.Models.Game
         public List<BoolKey> Collisions { get; set; } // active collision detection system for player
 
         // A MULTIPLIER of the avatar's own size, not world units: neutral and empty-track are 1, the floor
-        // (ValueRules.MinPlayerSize) is enforced on read, there is no maximum. Models/Game/CLAUDE.md
+        // (ValueRules.MinPlayerSize) is enforced on read, there is no maximum. Models/Game/AGENTS.md
 
         /// <summary> How large the player is drawn and hit, as a multiple of its ordinary size.
         /// Applied every frame; 1 leaves it alone. </summary>

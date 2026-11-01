@@ -1,6 +1,6 @@
 # The model contract: `IModel<T>`, generated
 
-Split out of `Models/CLAUDE.md`, which keeps the summary and links here. How the generator writes it
+Split out of `Models/AGENTS.md`, which keeps the summary and links here. How the generator writes it
 is `ROSLYN_GENERATORS.md`, "Model generator"; the helpers it calls are `UTILS_DESIGN.md`, "Model copying
 and merging (`ModelUtils`)".
 

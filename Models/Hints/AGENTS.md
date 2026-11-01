@@ -1,6 +1,6 @@
-# CLAUDE.md - Assets/Plugins/BH.SDK/Models/Hints
+# AGENTS.md - Assets/Plugins/BH.SDK/Models/Hints
 
-Read `Assets/Plugins/BH.SDK/Models/CLAUDE.md` first - it carries the folder index,
+Read `Models/AGENTS.md` first - it carries the folder index,
 the `IModel<T>` contract and the cross-folder effect/audio/theme model.
 
 `LevelHints` (`Level.Hints`) is the fifth aggregate on `Level` and the only one carrying **nothing an

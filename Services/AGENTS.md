@@ -1,12 +1,12 @@
-# CLAUDE.md - Assets/Plugins/BH.SDK/Services
+# AGENTS.md - Assets/Plugins/BH.SDK/Services
 
-Read `Assets/Plugins/BH.SDK/CLAUDE.md` first - it carries the mental model, the folder index and the
+Read `AGENTS.md` first - it carries the mental model, the folder index and the
 layer-wide conventions. This file is folder-local.
 
 `SerializationService`-adjacent but SDK-root-level: the level archive (`Content/`, `Archive/`,
 `Crypto/`, `LevelArchive/`, read together), resource `Collections/`, the `Profile/` archive, the
 built-in shape library (`Shapes/ShapeCatalogService`), the static `Controls/` device catalogue,
-`AudioAnalysis/` (tempo, onsets and sections of a track; its own `CLAUDE.md`), and
+`AudioAnalysis/` (tempo, onsets and sections of a track; its own `AGENTS.md`), and
 `CryptographyService`/`TextFormatService`/`FontCharacterService`.
 
 Why each is shaped as it is: `Docs/ARCHIVE.md` ("The folder at a glance" is this folder's map);

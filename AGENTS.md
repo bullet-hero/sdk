@@ -1,12 +1,12 @@
-# CLAUDE.md - bullet-hero-sdk
+# AGENTS.md - bullet-hero-sdk
 
 This is `bullet-hero-sdk` (root namespace `BH.SDK`), a standalone C# library defining the level/save
 file format for the game Bullet Hero. It's vendored into the main Unity project as a git submodule at
-`Assets/Plugins/BH.SDK` (own repo: `bullet-hero/sdk`, MIT license) - see the main
-project's root `CLAUDE.md` (Rule 4, "Open SDK") for *why* it's split out this way (player-data
-longevity, external interop with other rhythm games, third-party modding tools). **This file is
+`Assets/Plugins/BH.SDK` (own repo: `bullet-hero/sdk`, MIT license) - split out for player-data
+longevity, external interop with other rhythm games, and third-party modding tools. When the Unity
+checkout is available, its root `AGENTS.md` (Rule 4, "Open SDK") records that context. **This file is
 scoped to the SDK repo itself.** Prefer editing here directly over patching a vendored copy; the
-Unity project's own `CLAUDE.md`s document the *consumer* side (`Core`'s "SDK model vs runtime state"
+Unity project's own `AGENTS.md`s document the *consumer* side (`Core`'s "SDK model vs runtime state"
 split, `GameEditor`'s `TargetScope`/Prefab Mode).
 
 **The core asmdef references no `UnityEngine`** (`noEngineReferences: true`, Newtonsoft only); Unity
@@ -16,26 +16,50 @@ fixed by Unity, and build output goes to `bin~`/`obj~`, never a plain `bin/`. Fu
 `Docs/STANDALONE_BUILD.md`.
 
 **This layer's documentation is per-subfolder.** The index below names every folder and the file that
-describes it; each loads only when you touch a file in that folder.
+describes it; read the relevant file before editing a file in that folder.
+
+## Standalone instructions
+
+Paths in this file and its child instructions are relative to the SDK root unless explicitly
+identified as Unity-project context. Read the nearest folder `AGENTS.md` and its parent
+pointers before editing; a root-launched Codex session does not automatically read all children.
+Unity-project context is optional when working in the standalone SDK checkout.
+
+- **Never commit. Only the author commits.** An explicitly requested commit has no trailers.
+- Repository prose and comments are English; conversation with the author is Russian, in dense
+  telegraphic style. Use a spaced hyphen instead of em or en dashes.
+- Only the author creates or adds `.asmdef` files. Continue independent work while requesting
+  a genuinely required assembly. Unity creates `.meta` files; never hand-write one.
+- Read `Docs/SERIALIZATION.md`, "Keys", before adding or renaming a JSON key. A key's length
+  follows its cardinality: one per file uses full `snake_case`; thousands use abbreviations.
+  Every serialized member uses `Names.cs` and `[JsonProperty]`.
+- Existing model changes take `ModelGenerations.Current + 1`, a frozen snapshot and a migrator;
+  a wholly new independent domain has nothing to migrate. Newer files are refused, never
+  degraded. Read `Docs/VERSIONING.md` and `Versions/README.md` before changing the format.
+- Read `Docs/TESTING.md` before writing tests. Every test keeps its author, layer category and
+  exactly one difficulty category; every test folder owns `Metadata.cs`.
+- In a Unity checkout, apply its governing rules and `Docs/AGENT-WORKFLOW.md` as well. Unity MCP
+  inspection and tests are allowed; content/editor mutations require the author's permission.
+  This standalone context grants no additional editor permissions.
 
 ## Folder index
 
 | Folder | What is in it | Its own file |
 |---|---|---|
-| `Models/` | the level format itself (see "Object model" / "Value system" below for the architecturally… | `Models/CLAUDE.md` |
-| `Serialization/` | `SerializationService` (the JSON/.blob entry point), `Serializers/`, `Converters/Base/` +… | `Serialization/CLAUDE.md` |
-| `Versions/` | the model-versioning/migration system (`[ModelGeneration]`, `VersionedTypeRegistry`,… | `Versions/CLAUDE.md` |
-| `Rules/` | `public const` numeric/enum clamp tables (`FrameRules`, `ValueRules`, `LevelRules`,… | `Rules/CLAUDE.md` |
-| `Validations/` | the rule engine, in two halves. *Declarative*: `RuleAnalyzer`/`RuleFixer`… | `Validations/CLAUDE.md` |
-| `Utils/` | `BHSDKMath` (Unity-independent math, since the core assembly can't reference… | `Utils/CLAUDE.md` |
-| `Services/` | `SerializationService`-adjacent but SDK-root-level. **Four of its subfolders are the level-archive feature** - `Content/`, `Archive/` (tar.gz AND zip), `Crypto/`, `LevelArchive/` - and only… | `Services/CLAUDE.md` |
-| `Publishing/` | **the third validation pass, and the only one that asks a question about the outside… | `Publishing/CLAUDE.md` |
-| `Generators/` | authoring automation: a generator produces level content from a few parameters. Non-generic… | `Generators/CLAUDE.md` |
-| `Roslyn/` | the compile-time half: analyzers and incremental source generators, **running** since… | `Roslyn/CLAUDE.md` |
-| `UnityExtensions/` | everything that genuinely needs Unity, in four groups. Own asmdef, unconditionally requires… | `UnityExtensions/CLAUDE.md` |
-| `UnityIntegration/` | `Cat.cs`, a tiny `Debug.Log`-style logging façade (`Meow`/`MeowWarn`/ `MeowError`/...)… | `UnityIntegration/CLAUDE.md` |
-| `Agent/` | the pure half of the level-editing bridge: wire constants and DTOs, the readable value codec, `TimeAddress` and `MusicGrid`, the endpoint file. No level or save model lives here, so nothing in it bumps a version | `Agent/CLAUDE.md` |
-| `Tests/` | `BH.SDK.Tests.asmdef`, NUnit. **There is a SECOND test assembly**, `UnityExtensions/Tests/`… | `Tests/CLAUDE.md` |
+| `Models/` | the level format itself (see "Object model" / "Value system" below for the architecturally… | `Models/AGENTS.md` |
+| `Serialization/` | `SerializationService` (the JSON/.blob entry point), `Serializers/`, `Converters/Base/` +… | `Serialization/AGENTS.md` |
+| `Versions/` | the model-versioning/migration system (`[ModelGeneration]`, `VersionedTypeRegistry`,… | `Versions/AGENTS.md` |
+| `Rules/` | `public const` numeric/enum clamp tables (`FrameRules`, `ValueRules`, `LevelRules`,… | `Rules/AGENTS.md` |
+| `Validations/` | the rule engine, in two halves. *Declarative*: `RuleAnalyzer`/`RuleFixer`… | `Validations/AGENTS.md` |
+| `Utils/` | `BHSDKMath` (Unity-independent math, since the core assembly can't reference… | `Utils/AGENTS.md` |
+| `Services/` | `SerializationService`-adjacent but SDK-root-level. **Four of its subfolders are the level-archive feature** - `Content/`, `Archive/` (tar.gz AND zip), `Crypto/`, `LevelArchive/` - and only… | `Services/AGENTS.md` |
+| `Publishing/` | **the third validation pass, and the only one that asks a question about the outside… | `Publishing/AGENTS.md` |
+| `Generators/` | authoring automation: a generator produces level content from a few parameters. Non-generic… | `Generators/AGENTS.md` |
+| `Roslyn/` | the compile-time half: analyzers and incremental source generators, **running** since… | `Roslyn/AGENTS.md` |
+| `UnityExtensions/` | everything that genuinely needs Unity, in four groups. Own asmdef, unconditionally requires… | `UnityExtensions/AGENTS.md` |
+| `UnityIntegration/` | `Cat.cs`, a tiny `Debug.Log`-style logging façade (`Meow`/`MeowWarn`/ `MeowError`/...)… | `UnityIntegration/AGENTS.md` |
+| `Agent/` | the pure half of the level-editing bridge: wire constants and DTOs, the readable value codec, `TimeAddress` and `MusicGrid`, the endpoint file. No level or save model lives here, so nothing in it bumps a version | `Agent/AGENTS.md` |
+| `Tests/` | `BH.SDK.Tests.asmdef`, NUnit. **There is a SECOND test assembly**, `UnityExtensions/Tests/`… | `Tests/AGENTS.md` |
 
 ## Mental model
 
@@ -54,7 +78,7 @@ per-level at creation).
 
 Almost every "value-shaped" field is **polymorphic**: a keyframeable float, vector, or color can be a
 literal `Value`, `RandomMinMax[Step]`, `RandomCircle`/`RandomRect[Step]`, or (for colors) a
-`ThemeRef`. This is the SDK-side half of what the Unity project's `Assets/Code/Core/CLAUDE.md` calls
+`ThemeRef`. This is the SDK-side half of what the Unity project's `Assets/Code/Core/AGENTS.md` calls
 "two parallel data shapes": the SDK model keeps values tagged with their *kind*; Unity's runtime
 `*KeyState`/`*State` structs keep that same tag alive so `GamePlayer`'s jobs can re-roll randomness
 every frame instead of freezing it once at load.

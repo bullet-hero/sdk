@@ -54,7 +54,7 @@ namespace BH.SDK.Models.Objects
         public List<Color4Key> Colors { get; set; }
 
         // The only polymorphic key track: FontSizeKey draws at its size, AutoFontSizeKey is fitted into a
-        // band, and the LATER key of a pair decides the frame. Models/Objects/CLAUDE.md
+        // band, and the LATER key of a pair decides the frame. Models/Objects/AGENTS.md
 
         /// <summary> Font size track, animated independently of the object's Scales - one resizes
         /// glyphs, the other stretches the whole rendered block. </summary>

@@ -1,6 +1,6 @@
 # Scene objects: `RectObject`, its subtypes, ids and overrides
 
-Split out of `Models/Objects/CLAUDE.md`, which keeps the summary and links here.
+Split out of `Models/Objects/AGENTS.md`, which keeps the summary and links here.
 
 ## The object model
 
@@ -53,7 +53,7 @@ question and lives in the Unity project (`Core`'s `ShapeShaderResolver`); the fo
 three-way choice.
 
 **Polymorphism mechanism** (applies throughout the whole model tree, not just objects - see the Value system in `VALUES.md`
-and `Models/Values/CLAUDE.md`): `ObjectType` (byte enum) is resolved by `Serialization/Converters/CustomTypes/
+and `Models/Values/AGENTS.md`): `ObjectType` (byte enum) is resolved by `Serialization/Converters/CustomTypes/
 ObjectConverter.cs`, registered globally in `SerializationService`, **not** via a `[JsonConverter]`
 attribute on `RectObject` itself and **not** via Newtonsoft `TypeNameHandling`/`$type`. Adding a new
 `RectObject` subtype means extending `ObjectConverter.GetType`'s switch (otherwise an unknown tag

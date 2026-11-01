@@ -2,7 +2,7 @@
 {
     // Part of what a level FILE says: append-only, a retired number is never handed out again. The number
     // belongs to the DECLARATION (inheritance falls out), bands per declaring type; BHS1201-1203 enforce it.
-    // Rules and the root-addressing list: Models/Objects/CLAUDE.md
+    // Rules and the root-addressing list: Models/Objects/AGENTS.md
 
     /// <summary>
     /// Stable field ids a prefab override is addressed by - the "which field" half of a
@@ -67,11 +67,11 @@
 
         public const int PlacementOffset = 0x0501;
 
-        // PlacementDuration is a view onto Span's duration half, not a member. Models/Objects/CLAUDE.md
+        // PlacementDuration is a view onto Span's duration half, not a member. Models/Objects/AGENTS.md
         public const int PlacementDuration = 0x0502;
 
         // The root is addressable only for what the template owns; Span, Active, Layer, ParentObjectId and
-        // PlacementOffset are the placement's own and excluded. Models/Objects/CLAUDE.md
+        // PlacementOffset are the placement's own and excluded. Models/Objects/AGENTS.md
 
         /// <summary> Whether a <see cref="Primitives.ModificationKey"/> addressed at
         /// <see cref="Primitives.ObjectId.PrefabRoot"/> may name this field. </summary>

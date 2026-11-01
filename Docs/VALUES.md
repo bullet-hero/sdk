@@ -1,6 +1,6 @@
 # The polymorphic Value system
 
-Split out of `Models/Values/CLAUDE.md`, which keeps the summary and links here.
+Split out of `Models/Values/AGENTS.md`, which keeps the summary and links here.
 
 Every "authorable value" field goes through one of these interfaces (`Models/Interfaces/Values/`),
 each `: IModel<TSelf>` plus a single discriminator method returning a `*Type` enum:

@@ -43,7 +43,7 @@ namespace BH.SDK.Models.Objects
         public string Name { get; set; }
 
         // This IS the disable switch (it replaced Visible, which gated rendering only): Inactive
-        // contributes to neither path but stays alive as a parent. Models/Objects/CLAUDE.md
+        // contributes to neither path but stays alive as a parent. Models/Objects/AGENTS.md
 
         /// <summary> Whether the object participates at all - drawn and collided against. Applies
         /// down the hierarchy: an inactive parent takes its whole subtree with it. </summary>

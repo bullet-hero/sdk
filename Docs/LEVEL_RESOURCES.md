@@ -1,6 +1,6 @@
 # Level resources: the seven dictionaries, their ids, and the references that may be null
 
-Split out of `Models/Resources/CLAUDE.md`, which keeps the summary and links here. Design facts of
+Split out of `Models/Resources/AGENTS.md`, which keeps the summary and links here. Design facts of
 `Models/Resources/` that the code cannot say by itself. The id criterion (`Guid` vs `int`, and the sign
 table) is `IDENTIFIERS.md`; the texture enums' own reasoning is `ENUMS.md`, "Texture axes"; credit
 records are `RESOURCE_META.md`; collections on disk are `ARCHIVE.md`, "Collections".

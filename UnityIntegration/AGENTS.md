@@ -1,6 +1,6 @@
-# CLAUDE.md - Assets/Plugins/BH.SDK/UnityIntegration
+# AGENTS.md - Assets/Plugins/BH.SDK/UnityIntegration
 
-Read `Assets/Plugins/BH.SDK/CLAUDE.md` first - it carries the mental model, the folder index and the
+Read `AGENTS.md` first - it carries the mental model, the folder index and the
 layer-wide conventions. This file is folder-local.
 
 

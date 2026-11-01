@@ -1,6 +1,6 @@
-# CLAUDE.md - `Assets/Plugins/BH.SDK/Agent`
+# AGENTS.md - `Agent`
 
-Read `Assets/Plugins/BH.SDK/CLAUDE.md` first - it carries the mental model, the folder index and the
+Read `AGENTS.md` first - it carries the mental model, the folder index and the
 layer-wide conventions. This file is folder-local.
 
 The pure half of the level-editing bridge an MCP client drives the running editor through. The plan is

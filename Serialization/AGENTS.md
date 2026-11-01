@@ -1,6 +1,6 @@
-# CLAUDE.md - Assets/Plugins/BH.SDK/Serialization
+# AGENTS.md - Assets/Plugins/BH.SDK/Serialization
 
-Read `Assets/Plugins/BH.SDK/CLAUDE.md` first - it carries the mental model, the folder index and the
+Read `AGENTS.md` first - it carries the mental model, the folder index and the
 layer-wide conventions. This file is folder-local.
 
 `SerializationService` (the JSON/`.blob` entry point, at the folder root), `Serializers/`
@@ -36,5 +36,5 @@ layer-wide conventions. This file is folder-local.
   `BlobPrimitives` holds the five structs the generator cannot write.
 - **Editing `Roslyn/` changes nothing until the `.dll` is rebuilt**
   (`Tools/BH.SDK.Roslyn/Build Analyzer`, the `roslyn-rebuild` skill;
-  `Assets/Plugins/BH.SDK/Roslyn/README.md` is the record).
+  `Roslyn/README.md` is the record).
 - `CompatibilityService`/`SaveData<T>`/`JsonConverterData<T>` are gone - never reintroduce them.

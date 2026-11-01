@@ -1,11 +1,11 @@
 # The SDK test suite: why the fixtures are shaped the way they are
 
 Contributor reference for `Tests/`. The folder map and the three mandatory attributes are in
-`Tests/CLAUDE.md`; a test file keeps one line on why a case exists and the reasoning lives here.
+`Tests/AGENTS.md`; a test file keeps one line on why a case exists and the reasoning lives here.
 
 ## Shared fixtures and the attribute convention
 
-Moved here from the SDK's root `CLAUDE.md`.
+Moved here from the SDK's root `AGENTS.md`.
 
 - **`MockData.cs` is the shared fixture builder** (kept out of `SerializationTests` so every test
   file can reuse it). `CreateTestXxx`/`CreateValidXxx` factories deliberately touch as much field

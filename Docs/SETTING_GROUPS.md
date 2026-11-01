@@ -1,6 +1,6 @@
 Design facts of the settings groups in `Models/SettingGroups/` that the code cannot say by itself: why a
 default is what it is, why a field lives in one group rather than another. A contributor adding or changing a
-setting reads this first. `Models/SettingGroups/CLAUDE.md` is the structural map (which aggregate is which);
+setting reads this first. `Models/SettingGroups/AGENTS.md` is the structural map (which aggregate is which);
 every number a player sees is in `DocsPublic/`.
 
 Two rules run through the whole tree. **Settings belong to the PERSON, not the level**: two authors may
@@ -159,7 +159,7 @@ resolution, so a host may still override it per launch. Test it with `LevelRules
   while Bilinear against Trilinear stays a device cost. Read when a level's resources LOAD, so nothing pushes
   them through `SettingsApplier`.
 
-## Per-group notes (moved from `Models/SettingGroups/CLAUDE.md`)
+## Per-group notes (moved from `Models/SettingGroups/AGENTS.md`)
 
 Moved here whole from the folder file, which keeps the traps. Some of it restates the sections above
 in more detail. **Every "no bump" / "no migrator" below describes an addition made before 1.0.0**

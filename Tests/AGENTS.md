@@ -1,6 +1,6 @@
-# CLAUDE.md - Assets/Plugins/BH.SDK/Tests
+# AGENTS.md - Assets/Plugins/BH.SDK/Tests
 
-Read `Assets/Plugins/BH.SDK/CLAUDE.md` first - it carries the mental model, the folder index and the
+Read `AGENTS.md` first - it carries the mental model, the folder index and the
 layer-wide conventions. This file is folder-local.
 
 
@@ -25,8 +25,9 @@ hundred entries: a shape and its inverse tile the sector they were cut from, and
 whole) and `Tests/Utils/PrefabVirtualizationTests` (the pair that keeps a prefab placement's copies
 out of the file - both directions, the report's four findings, idempotence, and the two cases a
 reader has to survive: a file written before the change that still carries its copies, and a
-capacity hint swept off a thinned level. `Docs/Issues/PREFAB_VIRTUALIZATION_HISTORY.md` is the
-record). **`Tests/Rules/` is the bulk** -
+capacity hint swept off a thinned level. The Unity project's optional
+`Docs/Issues/PREFAB_VIRTUALIZATION_HISTORY.md` is the record; standalone behavior is documented in
+`Docs/PREFAB_PLACEMENT.md`). **`Tests/Rules/` is the bulk** -
   roughly one file per `[RuleXxx]` attribute on top of `BaseRuleTests` (the shared analyze/fix harness),
   `RuleCoverageTests` (fails if a rule has no test file), `RuleContextTests`, `RulesConsistencyTests`,
   `LevelGraphAnalyzerTests`, `ValidationFacadeTests`, `ModificationCheckedWriteTests`. Five of them

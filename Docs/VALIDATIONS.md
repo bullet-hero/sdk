@@ -1,7 +1,7 @@
 # Validations: the rule engine and the graph pass, design notes
 
 Contributor reference for `Validations/`. The folder map and the generated-walk story are in
-`Validations/CLAUDE.md`; per-rule reasoning is in `RULES.md`. This file holds the reasons the code
+`Validations/AGENTS.md`; per-rule reasoning is in `RULES.md`. This file holds the reasons the code
 comments used to carry.
 
 ## Three passes, three questions
@@ -66,7 +66,7 @@ because the mapping is per rule, not per occurrence.
 
 ## Rules, severities and the attribute families
 
-Moved here from `Validations/CLAUDE.md`, which keeps the summary.
+Moved here from `Validations/AGENTS.md`, which keeps the summary.
 
 - **What `Rules/` depends on.** `Rules/` classes are mostly pure `public const` numeric tables that
   depend on no model CLASS - at most on `Models/` enums and primitives (`FrameRules` on

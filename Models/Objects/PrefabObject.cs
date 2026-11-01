@@ -42,7 +42,7 @@ namespace BH.SDK.Models.Objects
         public Dictionary<ModificationKey, Modification> Modifications { get; set; }
 
         // The in-point: it moves every copy's span AND the placement's own instance origin, which must
-        // move together. Bound (not an attribute): FrameRules.MinPlacementOffset. Models/Objects/CLAUDE.md
+        // move together. Bound (not an attribute): FrameRules.MinPlacementOffset. Models/Objects/AGENTS.md
 
         /// <summary> How many frames into the template this placement starts playing. Zero plays it
         /// from its own first frame; negative leaves an empty head. </summary>
@@ -53,7 +53,7 @@ namespace BH.SDK.Models.Objects
 
         // A length of its own is an OVERRIDE, not a field: ApplyRoot rewrites it from the template, and
         // ApplyModifications runs after. Serialized by NEITHER codec (it is already in Span); the two JSON
-        // writers must agree byte for byte. Models/Objects/CLAUDE.md
+        // writers must agree byte for byte. Models/Objects/AGENTS.md
 
         /// <summary> The placement's own timeline length - the half of <see cref="RectObject.Span"/>
         /// a per-instance override may diverge in. </summary>

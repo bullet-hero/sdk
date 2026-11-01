@@ -10,7 +10,7 @@ using Newtonsoft.Json;
 namespace BH.SDK.Models.Values
 {
     // No permission flags: a ticked box is a claim nobody can check. A name, an address and the wording,
-    // and a custom licence is never auto-approved by a publish profile. Models/Values/CLAUDE.md
+    // and a custom licence is never auto-approved by a publish profile. Models/Values/AGENTS.md
 
     /// <summary>
     /// ILicense variant for terms no preset covers: the licence's name, where it is published, and its full

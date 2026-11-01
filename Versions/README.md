@@ -33,11 +33,11 @@ Versions/
     ...
 ```
 
-**A generation is one number, and it is assigned forward.** A domain that changes shape takes the
-next free number for ITSELF; the others stay where they are. So the folders are not a global ladder
-every domain climbs together - `V3/` may hold nothing but `LevelV3.cs` while every other domain is
-still at 1. `ModelGenerations` names the ones that exist, and `ModelGenerations.Current` is the
-maximum across the live domains.
+**A generation is one number, assigned forward from ONE global counter.** A domain that changes
+shape takes `ModelGenerations.Current + 1`; the others stay where they are. The folders are not a
+ladder every domain climbs together - `V3/` may hold nothing but `LevelV3.cs` while every other
+domain is still at 1. `ModelGenerations` names the ones that exist, and `ModelGenerations.Current`
+is the maximum across the live domains.
 
 Rules that keep this from turning into a mess as more generations pile up:
 
@@ -88,4 +88,4 @@ with, in three ways it could not before: a `.blob` half, a nested half, and a cr
 because it was the **only** thing that proved `VersionedTypeRegistry` and `IMigration` work at all - the two real
 snapshots this repo once had were deleted along with the bumps that needed them (before 1.0.0, when
 nothing on anyone's disk was worth migrating; since the release every change is a bump with a real
-snapshot here - the main project's `CLAUDE.md` Rule 11 - and `V1/` holds the first of them). `VersionedTypeRegistryTests` and `SerializationTests.TestLevelV0Migration` are what exercise it.
+snapshot here - the main project's `AGENTS.md` Rule 11 - and `V1/` holds the first of them). `VersionedTypeRegistryTests` and `SerializationTests.TestLevelV0Migration` are what exercise it.

@@ -26,7 +26,7 @@ namespace BH.SDK.Models.Objects
         public override ObjectType GetModelType() => ObjectType.ShapeObject;
 
         // Two ids, neither deriving from the other: what the player SEES and what they HIT.
-        // Models/Objects/CLAUDE.md
+        // Models/Objects/AGENTS.md
 
         /// <summary> Shape to draw, from the shared library. Null draws nothing at all - which,
         /// combined with a real ColliderId, is how an invisible hitbox is authored. </summary>

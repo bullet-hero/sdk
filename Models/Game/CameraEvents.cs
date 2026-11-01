@@ -20,7 +20,7 @@ namespace BH.SDK.Models.Game
     [GenerateModel]
     public sealed partial class CameraEvents : IModel<CameraEvents>
     {
-        // Which RectObject tracks the camera drops or replaces: Models/Game/CLAUDE.md
+        // Which RectObject tracks the camera drops or replaces: Models/Game/AGENTS.md
         
         /// <summary> Where the camera looks, in level space - it has no parent to be relative to. </summary>
         [RuleNotNull, RuleCollectionMaxCount(LevelRules.MaxCameraKeys)]

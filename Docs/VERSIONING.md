@@ -234,7 +234,7 @@ replaced.
 ### Changing a domain's shape
 
 **Until 1.0.0** the format changed **in place** - no snapshot, no migrator, no generation bump - and
-every domain stayed at 1. **Since the release** that is inverted, and the main project's `CLAUDE.md`
+every domain stayed at 1. **Since the release** that is inverted, and the main project's `AGENTS.md`
 Rule 11 is the record. A domain that changes shape now:
 
 1. takes `ModelGenerations.Current + 1` - the global counter, not the next free number for that
@@ -303,7 +303,7 @@ here for the same reason, and the two must stay in step.
 
 ### Machinery notes
 
-Moved here from `Serialization/CLAUDE.md`, which keeps the summary. `Versions/README.md` is the folder
+Moved here from `Serialization/AGENTS.md`, which keeps the summary. `Versions/README.md` is the folder
 convention (generation-first, e.g. `V0/` + `V0/Migrations/`, plus the "nested envelope always resolves
 to the domain's *current* type" rule).
 

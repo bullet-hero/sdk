@@ -4,7 +4,7 @@ The rules every consumer of a placement shares. Two consumers exist - the edit-t
 (Materialize/Resync, in the game project) and the load-time `PrefabVirtualizationUtils.Expand` - and they
 stay correct only together, which is why the rules live here: Core references the SDK, never the reverse.
 
-The data shape and the per-instance overrides were split out of `Models/Resources/CLAUDE.md`, which keeps
+The data shape and the per-instance overrides were split out of `Models/Resources/AGENTS.md`, which keeps
 the summary and links here.
 
 ## The template and the placement (data shape)
@@ -117,7 +117,7 @@ link. Three pieces:
 
 Overrides are **re-applied on top of a fresh template copy after every materialize/resync** (Unity-side:
 `Core`'s `PrefabMaterializer.ApplyModifications`; recorded by `GameEditor`'s
-`ModificationRecorder`/`EditObjectOperation.RecordModification` - see those folders' `CLAUDE.md`s).
+`ModificationRecorder`/`EditObjectOperation.RecordModification` - see those folders' `AGENTS.md`s).
 `Modifications` serializes through its own `Serialization/Converters/Dict/DictionaryModificationsConverter`
 (the key is recoverable from the value's own `Key` property, so it writes as a plain array - same family
 as `DictionaryAsListConverter`).

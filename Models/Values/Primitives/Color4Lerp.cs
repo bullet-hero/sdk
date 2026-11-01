@@ -11,7 +11,7 @@ namespace BH.SDK.Models.Values
 {
     // A segment, not a box: ONE roll is read by every component, so the value never leaves the line From-To.
     // No RulePropertyOrder, deliberately: ordering the pair would swap From and To and make a line that
-    // falls as it advances (x up, y down) unrepresentable. Models/Values/CLAUDE.md
+    // falls as it advances (x up, y down) unrepresentable. Models/Values/AGENTS.md
 
     /// <summary>
     /// An RGBA colour rolled along the segment between two colours: ONE roll read by every channel.

@@ -117,7 +117,7 @@ namespace BH.SDK.Models.Primitives
 
         // -3 => the template's own root: an ADDRESS, not a sentinel (Prefab.Root carries it as its own id),
         // and the one reserved id that is also an identity. Rejected at level scope, and Camera/LocalPlayer
-        // inside a template. Models/Objects/CLAUDE.md
+        // inside a template. Models/Objects/AGENTS.md
 
         /// <summary> The template's own root, as both a parent target and that object's own
         /// identity - meaningful only inside a prefab template. </summary>

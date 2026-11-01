@@ -109,7 +109,7 @@
 ## `UnityExtensions` leftovers
 
 - `Math2D` holds the four rotation primitives as NON-extension statics, and `defaults`/`TransformDefaults`
-  split by meaning - both in `UnityExtensions/CLAUDE.md`. `defaults.size` is zero because an empty size
+  split by meaning - both in `UnityExtensions/AGENTS.md`. `defaults.size` is zero because an empty size
   track is a group node with no extent; a type wanting the unit square gets an explicit keyframe at
   creation (the game's `SizeSeed`), since a seed can be deleted by the author and a fallback never can.
   `TransformDefaults` are NOT clamps and do not belong in `Rules/`: a clamp says what a value may be, these
@@ -150,7 +150,7 @@
 The SDK as a third party sees it: a DLL, a level folder, nothing else. Exit codes: 0 ok, 1 usage, 2 missing
 file, 3 round-trip mismatch, 4 newer than this SDK (so a script can run it).
 
-## The folder at a glance (moved from `Utils/CLAUDE.md`)
+## The folder at a glance (moved from `Utils/AGENTS.md`)
 
 The folder file keeps the traps; this is its catalogue, with the facts not stated elsewhere.
 
