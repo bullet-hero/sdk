@@ -1,4 +1,4 @@
-﻿**What a player or an SDK user reads about versions is public: https://bullethero.space/en/docs/sdk/versioning.** This file keeps what a contributor needs to change the machinery.
+﻿**What a player or an SDK user reads about versions is public: https://bullethero.vertoker.net/en/docs/sdk/versioning.** This file keeps what a contributor needs to change the machinery.
 
 Bullet Hero carries **six** different numbers that a reader could reasonably call "the version", and
 they belong to six different things. This file names all six, says where each is written, and says

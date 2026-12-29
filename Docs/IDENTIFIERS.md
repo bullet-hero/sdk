@@ -1,4 +1,4 @@
-﻿**What an SDK user reads about ids in the file is public: https://bullethero.space/en/docs/sdk/level-format.** This file keeps the criterion and its costs, for a contributor adding an id.
+﻿**What an SDK user reads about ids in the file is public: https://bullethero.vertoker.net/en/docs/sdk/level-format.** This file keeps the criterion and its costs, for a contributor adding an id.
 
 A level model addresses things four different ways - a `Guid`, an `int`, a frame number, and a
 string field path - and a reader who meets them in that order concludes the format is inconsistent.

@@ -186,7 +186,7 @@ namespace BH.SDK.Publishing
         // GPL/AGPL/LGPL absent on purpose (App Store terms collide); CC BY-SA and CC BY-ND absent per
         // the public UGC licensing policy. Reasons: Docs/PUBLISHING.md.
 
-        /// <summary> What the public UGC licensing policy (https://bullethero.space/en/notes/ugc-licensing-policy) describes: a level publishable as CC BY-NC because
+        /// <summary> What the public UGC licensing policy (https://bullethero.vertoker.net/en/notes/ugc-licensing-policy) describes: a level publishable as CC BY-NC because
         /// every resource in it already permits that. The baseline for a public server. </summary>
         public static PublishProfile CreateStandard() => new()
         {

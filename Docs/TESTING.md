@@ -305,7 +305,7 @@ Moved here from the SDK's root `AGENTS.md`.
 - **`AvatarRulesTests`**: the balance was re-read against Just Shapes & Beats', measured from its binary
   (its field is 1280x720 units against a 10-unit camera height, so its numbers divide by 72). Only the
   hitbox moved, 0.4 to 0.3; dash i-frames went 0.2 to 0.3 to sit on the cooldown (documented on
-  `DashCooldown`). The player-facing statement is the avatar page at `bullethero.space` and the
+  `DashCooldown`). The player-facing statement is the avatar page at `bullethero.vertoker.net` and the
   `avatar.*` keys of `DocsPublic/values.yaml`, the source of truth; a number moves there first. The test
   restates every value so a change fails with the old number visible. If one fails the question is not
   how to make it pass (see `RULES.md`, "Avatar balance"). The spawn ceiling spans two assemblies

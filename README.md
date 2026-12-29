@@ -4,7 +4,7 @@ The open level and save data model of the game Bullet Hero: models, serializatio
 `.blob`), validation, generators and level packages. It builds inside Unity
 and, without it, as a `netstandard2.1` DLL and the NuGet package `BulletHero.SDK`.
 
-**Documentation: https://bullethero.space/en/docs/sdk** - installing, the level format, the blob
+**Documentation: https://bullethero.vertoker.net/en/docs/sdk** - installing, the level format, the blob
 format, archives, versioning, validation, publishing profiles, writing generators, contributing.
 
 ## Install

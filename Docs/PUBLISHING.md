@@ -113,7 +113,7 @@ may carry. These are facts, not policy, so they are code and no profile can chan
 ## The site roster
 
 `TrustedSourceCatalog` is the public UGC licensing policy's site list as data
-(https://bullethero.space/en/notes/ugc-licensing-policy); the two are edited together. It ships as a
+(https://bullethero.vertoker.net/en/notes/ugc-licensing-policy); the two are edited together. It ships as a
 starting roster so a fresh server and a client with no server can grade a URL; every operator
 overrides it in their profile, and nothing downstream may assume an entry is present.
 
